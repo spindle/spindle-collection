@@ -68,7 +68,7 @@ _::range(1,4)->reject('$_ % 2')->dump();
 
 ```php
 _::from([1,1,2,1])->unique()->dump();
-// 1
+// 1, 2
 ```
 
 ### column(array|string $columns)
